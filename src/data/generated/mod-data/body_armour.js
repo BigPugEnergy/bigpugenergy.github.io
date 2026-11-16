@@ -9156,8 +9156,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_supported_by_level_x_arcane_surge",
-        "max": 1,
-        "min": 1
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -23855,8 +23855,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_agony_level",
-        "max": 10,
-        "min": 10
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -23884,8 +23884,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_ash_level",
-        "max": 10,
-        "min": 10
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -23913,8 +23913,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_ice_level",
-        "max": 10,
-        "min": 10
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -23942,8 +23942,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_purity_level",
-        "max": 10,
-        "min": 10
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -23971,8 +23971,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_thunder_level",
-        "max": 10,
-        "min": 10
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -24000,8 +24000,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_agony_level",
-        "max": 1,
-        "min": 1
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -24029,8 +24029,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_ash_level",
-        "max": 1,
-        "min": 1
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -24058,8 +24058,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_ice_level",
-        "max": 1,
-        "min": 1
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -24087,8 +24087,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_purity_level",
-        "max": 1,
-        "min": 1
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -24116,8 +24116,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_thunder_level",
-        "max": 1,
-        "min": 1
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -24145,8 +24145,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_agony_level",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -24174,8 +24174,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_ash_level",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -24203,8 +24203,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_ice_level",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -24232,8 +24232,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_purity_level",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -24261,8 +24261,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_thunder_level",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -24290,8 +24290,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_agony_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -24319,8 +24319,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_ash_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -24348,8 +24348,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_ice_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -24377,8 +24377,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_purity_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -24406,8 +24406,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_thunder_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -49793,8 +49793,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_supported_by_level_x_item_rarity",
-        "max": 10,
-        "min": 10
+        "max": 0,
+        "min": 0
       },
       {
         "id": "unique_monster_dropped_item_rarity_+%",
@@ -49827,8 +49827,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_supported_by_level_x_item_rarity",
-        "max": 15,
-        "min": 15
+        "max": 0,
+        "min": 0
       },
       {
         "id": "unique_monster_dropped_item_rarity_+%",
@@ -49861,8 +49861,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_supported_by_level_x_item_rarity",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       },
       {
         "id": "unique_monster_dropped_item_rarity_+%",

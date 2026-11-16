@@ -22107,8 +22107,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_decoy_totem_level",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -22136,8 +22136,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_decoy_totem_level",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -29724,8 +29724,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_increased_duration",
-        "max": 15,
-        "min": 15
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -29758,8 +29758,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_increased_duration",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46075,8 +46075,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_supported_by_level_x_fortify",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46104,8 +46104,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_supported_by_level_x_fortify",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46133,8 +46133,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_get_life_leech_level",
-        "max": 15,
-        "min": 15
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46162,8 +46162,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_get_life_leech_level",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46259,8 +46259,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_ranged_attack_totem",
-        "max": 18,
-        "min": 18
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46293,8 +46293,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_ranged_attack_totem",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46327,8 +46327,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_ranged_attack_totem",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46361,8 +46361,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_ranged_attack_totem",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46395,8 +46395,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_spell_totem_level",
-        "max": 18,
-        "min": 18
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46429,8 +46429,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_spell_totem_level",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46463,8 +46463,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_spell_totem_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46497,8 +46497,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_spell_totem_level",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46531,8 +46531,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_ranged_attack_totem",
-        "max": 18,
-        "min": 18
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46565,8 +46565,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_ranged_attack_totem",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46599,8 +46599,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_ranged_attack_totem",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46633,8 +46633,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_ranged_attack_totem",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46667,8 +46667,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_spell_totem_level",
-        "max": 18,
-        "min": 18
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46701,8 +46701,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_spell_totem_level",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46735,8 +46735,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_spell_totem_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -46769,8 +46769,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_spell_totem_level",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -47871,7 +47871,7 @@ export const MODS = {
       },
       {
         "tag": "ring",
-        "weight": 200
+        "weight": 50
       },
       {
         "tag": "default",

@@ -5119,8 +5119,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_trap_level",
-        "max": 18,
-        "min": 18
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -5153,8 +5153,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_trap_level",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -5187,8 +5187,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_trap_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -5221,8 +5221,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_trap_level",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -7291,8 +7291,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_chance_to_bleed",
-        "max": 16,
-        "min": 16
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -7325,8 +7325,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_chance_to_bleed",
-        "max": 18,
-        "min": 18
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -7359,8 +7359,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_chance_to_bleed",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -7393,8 +7393,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_chance_to_bleed",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -7967,8 +7967,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_blind_level",
-        "max": 16,
-        "min": 16
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -8001,8 +8001,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_blind_level",
-        "max": 18,
-        "min": 18
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -8035,8 +8035,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_blind_level",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -8069,8 +8069,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_blind_level",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -35631,8 +35631,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_get_added_chaos_damage_level",
-        "max": 10,
-        "min": 10
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -35660,8 +35660,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_supported_by_x_added_cold_damage",
-        "max": 10,
-        "min": 10
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -35689,8 +35689,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_get_added_lightning_damage_level",
-        "max": 10,
-        "min": 10
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -35718,8 +35718,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_get_added_chaos_damage_level",
-        "max": 1,
-        "min": 1
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -35747,8 +35747,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_supported_by_x_added_cold_damage",
-        "max": 1,
-        "min": 1
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -35776,8 +35776,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_get_added_lightning_damage_level",
-        "max": 1,
-        "min": 1
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -35805,8 +35805,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_get_added_chaos_damage_level",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -35834,8 +35834,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_supported_by_x_added_cold_damage",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -35863,8 +35863,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_get_added_lightning_damage_level",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -35892,8 +35892,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_get_added_chaos_damage_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -35921,8 +35921,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_supported_by_x_added_cold_damage",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -35950,8 +35950,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_get_added_lightning_damage_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -40284,8 +40284,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_additional_accuracy_level",
-        "max": 16,
-        "min": 16
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -40318,8 +40318,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_additional_accuracy_level",
-        "max": 18,
-        "min": 18
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -40352,8 +40352,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_additional_accuracy_level",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -40386,8 +40386,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_additional_accuracy_level",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -41310,8 +41310,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_faster_attacks_level",
-        "max": 16,
-        "min": 16
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -41344,8 +41344,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_faster_attacks_level",
-        "max": 18,
-        "min": 18
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -41378,8 +41378,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_faster_attacks_level",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -41412,8 +41412,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_faster_attacks_level",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -41503,8 +41503,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_faster_cast_level",
-        "max": 16,
-        "min": 16
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -41537,8 +41537,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_faster_cast_level",
-        "max": 18,
-        "min": 18
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -41571,8 +41571,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_faster_cast_level",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -41605,8 +41605,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_faster_cast_level",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -51168,8 +51168,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_X_lesser_poison",
-        "max": 16,
-        "min": 16
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -51202,8 +51202,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_X_lesser_poison",
-        "max": 18,
-        "min": 18
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -51236,8 +51236,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_X_lesser_poison",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -51270,8 +51270,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_X_lesser_poison",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -51304,8 +51304,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_X_lesser_poison",
-        "max": 16,
-        "min": 16
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -51338,8 +51338,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_X_lesser_poison",
-        "max": 18,
-        "min": 18
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -51372,8 +51372,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_X_lesser_poison",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -51406,8 +51406,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_X_lesser_poison",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -52096,8 +52096,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_slower_projectiles",
-        "max": 16,
-        "min": 16
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -52130,8 +52130,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_slower_projectiles",
-        "max": 18,
-        "min": 18
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -52164,8 +52164,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_slower_projectiles",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -52198,8 +52198,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_slower_projectiles",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -52232,8 +52232,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_faster_projectiles_level",
-        "max": 16,
-        "min": 16
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -52266,8 +52266,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_faster_projectiles_level",
-        "max": 18,
-        "min": 18
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -52300,8 +52300,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_faster_projectiles_level",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -52334,8 +52334,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_faster_projectiles_level",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -55567,8 +55567,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_supported_by_x_mana_leech",
-        "max": 15,
-        "min": 15
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -55596,8 +55596,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_supported_by_x_mana_leech",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       },
       {
         "id": "maximum_mana_leech_rate_+%",
@@ -55635,8 +55635,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_trap_cooldown",
-        "max": 16,
-        "min": 16
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -55669,8 +55669,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_trap_cooldown",
-        "max": 18,
-        "min": 18
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -55703,8 +55703,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_trap_cooldown",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -55737,8 +55737,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_trap_cooldown",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -55771,8 +55771,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_trap_and_mine_damage",
-        "max": 16,
-        "min": 16
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -55805,8 +55805,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_trap_and_mine_damage",
-        "max": 18,
-        "min": 18
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -55839,8 +55839,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_trap_and_mine_damage",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -55873,8 +55873,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_trap_and_mine_damage",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -55907,8 +55907,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_trap_level",
-        "max": 18,
-        "min": 18
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -55941,8 +55941,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_trap_level",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -55975,8 +55975,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_trap_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -56009,8 +56009,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_get_trap_level",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -56043,8 +56043,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_trap_cooldown",
-        "max": 16,
-        "min": 16
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -56077,8 +56077,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_trap_cooldown",
-        "max": 18,
-        "min": 18
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -56111,8 +56111,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_trap_cooldown",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -56145,8 +56145,8 @@ export const MODS = {
       },
       {
         "id": "local_display_socketed_gems_supported_by_level_x_trap_cooldown",
-        "max": 25,
-        "min": 25
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -57293,7 +57293,7 @@ export const MODS = {
       },
       {
         "tag": "ring",
-        "weight": 200
+        "weight": 50
       },
       {
         "tag": "default",

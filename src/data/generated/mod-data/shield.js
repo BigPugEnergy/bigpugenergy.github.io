@@ -20712,8 +20712,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_supported_by_level_x_cast_on_damage_taken",
-        "max": 5,
-        "min": 5
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -21980,8 +21980,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_supported_by_level_x_empower",
-        "max": 3,
-        "min": 3
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -22013,8 +22013,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_supported_by_level_x_empower",
-        "max": 3,
-        "min": 3
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -22046,8 +22046,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_supported_by_level_x_enhance",
-        "max": 3,
-        "min": 3
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -22079,8 +22079,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_supported_by_level_x_enhance",
-        "max": 3,
-        "min": 3
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -22112,8 +22112,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_supported_by_level_x_enlighten",
-        "max": 3,
-        "min": 3
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -22145,8 +22145,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_socketed_gems_supported_by_level_x_enlighten",
-        "max": 3,
-        "min": 3
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -29853,8 +29853,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skil_convocation_level",
-        "max": 1,
-        "min": 1
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],

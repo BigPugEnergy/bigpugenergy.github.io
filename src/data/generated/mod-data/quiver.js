@@ -9765,8 +9765,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_projectile_weakness_level",
-        "max": 10,
-        "min": 10
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -9794,8 +9794,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_projectile_weakness_level",
-        "max": 1,
-        "min": 1
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -9823,8 +9823,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_projectile_weakness_level",
-        "max": 20,
-        "min": 20
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -9852,8 +9852,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_projectile_weakness_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],

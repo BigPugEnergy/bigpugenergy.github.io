@@ -7309,8 +7309,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_ash_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -7338,8 +7338,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_ice_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -7367,8 +7367,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_herald_of_thunder_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -18941,8 +18941,8 @@ export const MODS = {
     "stats": [
       {
         "id": "light_radius_+%",
-        "max": 15,
-        "min": 15
+        "max": 30,
+        "min": 21
       },
       {
         "id": "accuracy_rating_+%",
@@ -18979,8 +18979,8 @@ export const MODS = {
     "stats": [
       {
         "id": "light_radius_+%",
-        "max": 5,
-        "min": 5
+        "max": 15,
+        "min": 10
       },
       {
         "id": "accuracy_rating_+%",
@@ -19017,8 +19017,8 @@ export const MODS = {
     "stats": [
       {
         "id": "light_radius_+%",
-        "max": 10,
-        "min": 10
+        "max": 20,
+        "min": 16
       },
       {
         "id": "accuracy_rating_+%",
@@ -22851,7 +22851,7 @@ export const MODS = {
       },
       {
         "tag": "ring",
-        "weight": 200
+        "weight": 50
       },
       {
         "tag": "default",
@@ -22884,7 +22884,7 @@ export const MODS = {
       },
       {
         "tag": "ring",
-        "weight": 200
+        "weight": 50
       },
       {
         "tag": "default",
@@ -22917,7 +22917,7 @@ export const MODS = {
       },
       {
         "tag": "ring",
-        "weight": 200
+        "weight": 50
       },
       {
         "tag": "default",
@@ -28800,7 +28800,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -28808,7 +28808,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -28816,7 +28816,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -33570,7 +33570,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring_can_roll_minion_modifiers,ring,default",
       "itemClass": "Rings"
     },
@@ -33578,7 +33578,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring_can_roll_minion_modifiers,ring,default",
       "itemClass": "Rings"
     },
@@ -33586,7 +33586,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring_can_roll_minion_modifiers,ring,default",
       "itemClass": "Rings"
     },
@@ -38156,7 +38156,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -38164,7 +38164,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -38172,7 +38172,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -42742,7 +42742,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,atlas_base_type,ringatlas4,ring,default",
       "itemClass": "Rings"
     },
@@ -42750,7 +42750,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,atlas_base_type,ringatlas4,ring,default",
       "itemClass": "Rings"
     },
@@ -42758,7 +42758,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,atlas_base_type,ringatlas4,ring,default",
       "itemClass": "Rings"
     },
@@ -47328,7 +47328,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,experimental_base,ring,default",
       "itemClass": "Rings"
     },
@@ -47336,7 +47336,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,experimental_base,ring,default",
       "itemClass": "Rings"
     },
@@ -47344,7 +47344,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,experimental_base,ring,default",
       "itemClass": "Rings"
     },
@@ -51914,7 +51914,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,experimental_base,ring,default",
       "itemClass": "Rings"
     },
@@ -51922,7 +51922,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,experimental_base,ring,default",
       "itemClass": "Rings"
     },
@@ -51930,7 +51930,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,experimental_base,ring,default",
       "itemClass": "Rings"
     },
@@ -56500,7 +56500,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -56508,7 +56508,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -56516,7 +56516,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -61086,7 +61086,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -61094,7 +61094,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -61102,7 +61102,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -65672,7 +65672,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -65680,7 +65680,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -65688,7 +65688,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -70258,7 +70258,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -70266,7 +70266,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -70274,7 +70274,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -74844,7 +74844,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -74852,7 +74852,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -74860,7 +74860,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -79430,7 +79430,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -79438,7 +79438,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -79446,7 +79446,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -84016,7 +84016,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -84024,7 +84024,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -84032,7 +84032,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -88602,7 +88602,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -88610,7 +88610,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -88618,7 +88618,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -93188,7 +93188,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,experimental_base,ring,default",
       "itemClass": "Rings"
     },
@@ -93196,7 +93196,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,experimental_base,ring,default",
       "itemClass": "Rings"
     },
@@ -93204,7 +93204,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,experimental_base,ring,default",
       "itemClass": "Rings"
     },
@@ -97958,7 +97958,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring_can_roll_minion_modifiers,ring,default",
       "itemClass": "Rings"
     },
@@ -97966,7 +97966,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring_can_roll_minion_modifiers,ring,default",
       "itemClass": "Rings"
     },
@@ -97974,7 +97974,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring_can_roll_minion_modifiers,ring,default",
       "itemClass": "Rings"
     },
@@ -102544,7 +102544,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -102552,7 +102552,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -102560,7 +102560,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -107130,7 +107130,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,demigods,ring,default",
       "itemClass": "Rings"
     },
@@ -107138,7 +107138,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,demigods,ring,default",
       "itemClass": "Rings"
     },
@@ -107146,7 +107146,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,demigods,ring,default",
       "itemClass": "Rings"
     },
@@ -111716,7 +111716,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,experimental_base,ring,default",
       "itemClass": "Rings"
     },
@@ -111724,7 +111724,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,experimental_base,ring,default",
       "itemClass": "Rings"
     },
@@ -111732,7 +111732,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,experimental_base,ring,default",
       "itemClass": "Rings"
     },
@@ -116302,7 +116302,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,atlas_base_type,ringatlas5,ring,default",
       "itemClass": "Rings"
     },
@@ -116310,7 +116310,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,atlas_base_type,ringatlas5,ring,default",
       "itemClass": "Rings"
     },
@@ -116318,7 +116318,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,atlas_base_type,ringatlas5,ring,default",
       "itemClass": "Rings"
     },
@@ -120888,7 +120888,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -120896,7 +120896,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -120904,7 +120904,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -125474,7 +125474,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,demigods,ring,default",
       "itemClass": "Rings"
     },
@@ -125482,7 +125482,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,demigods,ring,default",
       "itemClass": "Rings"
     },
@@ -125490,7 +125490,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,demigods,ring,default",
       "itemClass": "Rings"
     },
@@ -130060,7 +130060,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,experimental_base,ring,default",
       "itemClass": "Rings"
     },
@@ -130068,7 +130068,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,experimental_base,ring,default",
       "itemClass": "Rings"
     },
@@ -130076,7 +130076,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,experimental_base,ring,default",
       "itemClass": "Rings"
     },
@@ -134646,7 +134646,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -134654,7 +134654,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -134662,7 +134662,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -139232,7 +139232,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -139240,7 +139240,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -139248,7 +139248,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -143818,7 +143818,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,atlas_base_type,ringatlas2,ring,default",
       "itemClass": "Rings"
     },
@@ -143826,7 +143826,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,atlas_base_type,ringatlas2,ring,default",
       "itemClass": "Rings"
     },
@@ -143834,7 +143834,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,atlas_base_type,ringatlas2,ring,default",
       "itemClass": "Rings"
     },
@@ -148404,7 +148404,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -148412,7 +148412,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -148420,7 +148420,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -152990,7 +152990,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -152998,7 +152998,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -153006,7 +153006,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -157576,7 +157576,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -157584,7 +157584,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -157592,7 +157592,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -162162,7 +162162,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -162170,7 +162170,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -162178,7 +162178,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -166748,7 +166748,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -166756,7 +166756,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -166764,7 +166764,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -171334,7 +171334,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -171342,7 +171342,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -171350,7 +171350,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -175920,7 +175920,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -175928,7 +175928,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -175936,7 +175936,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -180506,7 +180506,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,experimental_base,ring,default",
       "itemClass": "Rings"
     },
@@ -180514,7 +180514,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,experimental_base,ring,default",
       "itemClass": "Rings"
     },
@@ -180522,7 +180522,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,experimental_base,ring,default",
       "itemClass": "Rings"
     },
@@ -185092,7 +185092,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -185100,7 +185100,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -185108,7 +185108,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -189678,7 +189678,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -189686,7 +189686,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -189694,7 +189694,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -194264,7 +194264,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -194272,7 +194272,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -194280,7 +194280,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -198850,7 +198850,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -198858,7 +198858,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -198866,7 +198866,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -203436,7 +203436,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -203444,7 +203444,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -203452,7 +203452,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -208022,7 +208022,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -208030,7 +208030,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -208038,7 +208038,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -212608,7 +212608,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,atlas_base_type,ringatlas1,ring,default",
       "itemClass": "Rings"
     },
@@ -212616,7 +212616,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,atlas_base_type,ringatlas1,ring,default",
       "itemClass": "Rings"
     },
@@ -212624,7 +212624,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,atlas_base_type,ringatlas1,ring,default",
       "itemClass": "Rings"
     },
@@ -217194,7 +217194,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -217202,7 +217202,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -217210,7 +217210,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -221780,7 +221780,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -221788,7 +221788,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -221796,7 +221796,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,ring,default",
       "itemClass": "Rings"
     },
@@ -226366,7 +226366,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -226374,7 +226374,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -226382,7 +226382,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "ring,default",
       "itemClass": "Rings"
     },
@@ -230952,7 +230952,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "twostonering,ring,default",
       "itemClass": "Rings"
     },
@@ -230960,7 +230960,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "twostonering,ring,default",
       "itemClass": "Rings"
     },
@@ -230968,7 +230968,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "twostonering,ring,default",
       "itemClass": "Rings"
     },
@@ -235538,7 +235538,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "twostonering,ring,default",
       "itemClass": "Rings"
     },
@@ -235546,7 +235546,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "twostonering,ring,default",
       "itemClass": "Rings"
     },
@@ -235554,7 +235554,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "twostonering,ring,default",
       "itemClass": "Rings"
     },
@@ -240124,7 +240124,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "twostonering,ring,default",
       "itemClass": "Rings"
     },
@@ -240132,7 +240132,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "twostonering,ring,default",
       "itemClass": "Rings"
     },
@@ -240140,7 +240140,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "twostonering,ring,default",
       "itemClass": "Rings"
     },
@@ -244758,7 +244758,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "unset_ring,ring,default",
       "itemClass": "Rings"
     },
@@ -244766,7 +244766,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "unset_ring,ring,default",
       "itemClass": "Rings"
     },
@@ -244774,7 +244774,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "unset_ring,ring,default",
       "itemClass": "Rings"
     },
@@ -249344,7 +249344,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxFrenzyChargesCorrupted",
       "generationType": "corrupted",
       "group": "MaximumFrenzyCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,atlas_base_type,ringatlas3,ring,default",
       "itemClass": "Rings"
     },
@@ -249352,7 +249352,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaximumEnduranceChargesCorruption",
       "generationType": "corrupted",
       "group": "MaximumEnduranceCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,atlas_base_type,ringatlas3,ring,default",
       "itemClass": "Rings"
     },
@@ -249360,7 +249360,7 @@ export const MODS_BY_BASE = {
       "id": "V2MaxPowerChargesCorrupted",
       "generationType": "corrupted",
       "group": "IncreasedMaximumPowerCharges",
-      "weight": 200,
+      "weight": 50,
       "source": "not_for_sale,atlas_base_type,ringatlas3,ring,default",
       "itemClass": "Rings"
     },

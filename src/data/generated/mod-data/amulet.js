@@ -18803,8 +18803,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_anger_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -18832,8 +18832,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_clarity_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -18861,8 +18861,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_determination_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -18890,8 +18890,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_discipline_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -18919,8 +18919,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_level_X_envy",
-        "max": 15,
-        "min": 15
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -18948,8 +18948,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_grace_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -18977,8 +18977,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_haste_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -19006,8 +19006,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_hatred_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -19035,8 +19035,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_vitality_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -19064,8 +19064,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_wrath_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],

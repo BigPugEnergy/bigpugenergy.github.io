@@ -4506,8 +4506,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_abyssal_cry_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -4535,8 +4535,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_enduring_cry_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
@@ -4564,8 +4564,8 @@ export const MODS = {
     "stats": [
       {
         "id": "local_display_grants_skill_rallying_cry_level",
-        "max": 22,
-        "min": 22
+        "max": 0,
+        "min": 0
       }
     ],
     "levels": [],
