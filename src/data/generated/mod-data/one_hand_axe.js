@@ -24155,7 +24155,7 @@ export const MODS = {
   "WeaponTreeAddedChaosPerLowestAttribute": {
     "id": "WeaponTreeAddedChaosPerLowestAttribute",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
     "type": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
@@ -24189,7 +24189,7 @@ export const MODS = {
   "WeaponTreeAddedColdPerDex": {
     "id": "WeaponTreeAddedColdPerDex",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeAddedColdDamagePerDexterity",
     "type": "WeaponTreeAddedColdDamagePerDexterity",
@@ -24243,7 +24243,7 @@ export const MODS = {
   "WeaponTreeAddedFirePerStr": {
     "id": "WeaponTreeAddedFirePerStr",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeAddedFireDamagePerStrength",
     "type": "WeaponTreeAddedFireDamagePerStrength",
@@ -24297,7 +24297,7 @@ export const MODS = {
   "WeaponTreeLocalAlwaysHitReducedAttackSpeed": {
     "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
     "type": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
@@ -24331,7 +24331,7 @@ export const MODS = {
   "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance": {
     "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
     "type": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
@@ -24365,7 +24365,7 @@ export const MODS = {
   "WeaponTreeMaximumEnduranceCharges": {
     "id": "WeaponTreeMaximumEnduranceCharges",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeMaximumCharges",
     "type": "WeaponTreeMaximumCharges",
@@ -24408,7 +24408,7 @@ export const MODS = {
   "WeaponTreeMaximumFrenzyCharges": {
     "id": "WeaponTreeMaximumFrenzyCharges",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeMaximumCharges",
     "type": "WeaponTreeMaximumCharges",
@@ -24451,7 +24451,7 @@ export const MODS = {
   "WeaponTreeMaximumPowerCharges": {
     "id": "WeaponTreeMaximumPowerCharges",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeMaximumCharges",
     "type": "WeaponTreeMaximumCharges",
@@ -24494,7 +24494,7 @@ export const MODS = {
   "WeaponTreeRampage1": {
     "id": "WeaponTreeRampage1",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeSimulatedRampage",
     "type": "WeaponTreeSimulatedRampage",
@@ -24523,7 +24523,7 @@ export const MODS = {
   "WeaponTreeSupportEmpower": {
     "id": "WeaponTreeSupportEmpower",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeSupportEmpower",
     "type": "WeaponTreeSupportEmpower",
@@ -24556,7 +24556,7 @@ export const MODS = {
   "WeaponTreeSupportEmpowerHardMode": {
     "id": "WeaponTreeSupportEmpowerHardMode",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeSupportEmpower",
     "type": "WeaponTreeSupportEmpower",
@@ -24589,7 +24589,7 @@ export const MODS = {
   "WeaponTreeSupportEnhance": {
     "id": "WeaponTreeSupportEnhance",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeSupportEnhance",
     "type": "WeaponTreeSupportEnhance",
@@ -24622,7 +24622,7 @@ export const MODS = {
   "WeaponTreeSupportEnhanceHardMode": {
     "id": "WeaponTreeSupportEnhanceHardMode",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeSupportEnhance",
     "type": "WeaponTreeSupportEnhance",
@@ -24655,7 +24655,7 @@ export const MODS = {
   "WeaponTreeSupportEnlighten": {
     "id": "WeaponTreeSupportEnlighten",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeSupportEnlighten",
     "type": "WeaponTreeSupportEnlighten",
@@ -24688,7 +24688,7 @@ export const MODS = {
   "WeaponTreeSupportEnlightenHardMode": {
     "id": "WeaponTreeSupportEnlightenHardMode",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeSupportEnlighten",
     "type": "WeaponTreeSupportEnlighten",
@@ -28508,7 +28508,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -28516,7 +28516,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -28524,7 +28524,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -28532,7 +28532,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -28540,7 +28540,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -28548,7 +28548,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -28556,7 +28556,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -28564,7 +28564,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -28572,7 +28572,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -28580,7 +28580,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -28588,7 +28588,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -28596,7 +28596,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -28604,7 +28604,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -28612,7 +28612,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -28620,7 +28620,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -32414,7 +32414,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -32422,7 +32422,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -32430,7 +32430,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -32438,7 +32438,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -32446,7 +32446,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -32454,7 +32454,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -32462,7 +32462,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -32470,7 +32470,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -32478,7 +32478,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -32486,7 +32486,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -32494,7 +32494,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -32502,7 +32502,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -32510,7 +32510,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -32518,7 +32518,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -32526,7 +32526,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -36320,7 +36320,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -36328,7 +36328,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -36336,7 +36336,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -36344,7 +36344,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -36352,7 +36352,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -36360,7 +36360,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -36368,7 +36368,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -36376,7 +36376,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -36384,7 +36384,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -36392,7 +36392,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -36400,7 +36400,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -36408,7 +36408,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -36416,7 +36416,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -36424,7 +36424,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -36432,7 +36432,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -40226,7 +40226,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -40234,7 +40234,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -40242,7 +40242,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -40250,7 +40250,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -40258,7 +40258,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -40266,7 +40266,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -40274,7 +40274,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -40282,7 +40282,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -40290,7 +40290,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -40298,7 +40298,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -40306,7 +40306,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -40314,7 +40314,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -40322,7 +40322,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -40330,7 +40330,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -40338,7 +40338,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -44132,7 +44132,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -44140,7 +44140,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -44148,7 +44148,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -44156,7 +44156,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -44164,7 +44164,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -44172,7 +44172,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -44180,7 +44180,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -44188,7 +44188,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -44196,7 +44196,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -44204,7 +44204,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -44212,7 +44212,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -44220,7 +44220,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -44228,7 +44228,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -44236,7 +44236,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -44244,7 +44244,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -48038,7 +48038,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -48046,7 +48046,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -48054,7 +48054,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -48062,7 +48062,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -48070,7 +48070,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -48078,7 +48078,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -48086,7 +48086,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -48094,7 +48094,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -48102,7 +48102,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -48110,7 +48110,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -48118,7 +48118,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -48126,7 +48126,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -48134,7 +48134,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -48142,7 +48142,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -48150,7 +48150,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -51944,7 +51944,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -51952,7 +51952,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -51960,7 +51960,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -51968,7 +51968,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -51976,7 +51976,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -51984,7 +51984,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -51992,7 +51992,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -52000,7 +52000,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -52008,7 +52008,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -52016,7 +52016,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -52024,7 +52024,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -52032,7 +52032,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -52040,7 +52040,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -52048,7 +52048,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -52056,7 +52056,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -55850,7 +55850,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -55858,7 +55858,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -55866,7 +55866,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -55874,7 +55874,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -55882,7 +55882,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -55890,7 +55890,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -55898,7 +55898,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -55906,7 +55906,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -55914,7 +55914,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -55922,7 +55922,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -55930,7 +55930,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -55938,7 +55938,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -55946,7 +55946,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -55954,7 +55954,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -55962,7 +55962,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -59756,7 +59756,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -59764,7 +59764,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -59772,7 +59772,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -59780,7 +59780,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -59788,7 +59788,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -59796,7 +59796,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -59804,7 +59804,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -59812,7 +59812,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -59820,7 +59820,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -59828,7 +59828,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -59836,7 +59836,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -59844,7 +59844,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -59852,7 +59852,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -59860,7 +59860,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -59868,7 +59868,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -63662,7 +63662,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -63670,7 +63670,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -63678,7 +63678,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -63686,7 +63686,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -63694,7 +63694,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -63702,7 +63702,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -63710,7 +63710,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -63718,7 +63718,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -63726,7 +63726,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -63734,7 +63734,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -63742,7 +63742,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -63750,7 +63750,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -63758,7 +63758,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -63766,7 +63766,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -63774,7 +63774,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -67568,7 +67568,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -67576,7 +67576,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -67584,7 +67584,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -67592,7 +67592,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -67600,7 +67600,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -67608,7 +67608,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -67616,7 +67616,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -67624,7 +67624,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -67632,7 +67632,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -67640,7 +67640,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -67648,7 +67648,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -67656,7 +67656,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -67664,7 +67664,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -67672,7 +67672,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -67680,7 +67680,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -71474,7 +71474,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -71482,7 +71482,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -71490,7 +71490,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -71498,7 +71498,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -71506,7 +71506,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -71514,7 +71514,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -71522,7 +71522,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -71530,7 +71530,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -71538,7 +71538,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -71546,7 +71546,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -71554,7 +71554,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -71562,7 +71562,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -71570,7 +71570,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -71578,7 +71578,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -71586,7 +71586,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -75380,7 +75380,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -75388,7 +75388,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -75396,7 +75396,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -75404,7 +75404,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -75412,7 +75412,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -75420,7 +75420,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -75428,7 +75428,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -75436,7 +75436,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -75444,7 +75444,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -75452,7 +75452,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -75460,7 +75460,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -75468,7 +75468,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -75476,7 +75476,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -75484,7 +75484,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -75492,7 +75492,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -79286,7 +79286,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -79294,7 +79294,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -79302,7 +79302,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -79310,7 +79310,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -79318,7 +79318,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -79326,7 +79326,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -79334,7 +79334,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -79342,7 +79342,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -79350,7 +79350,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -79358,7 +79358,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -79366,7 +79366,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -79374,7 +79374,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -79382,7 +79382,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -79390,7 +79390,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -79398,7 +79398,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -83192,7 +83192,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -83200,7 +83200,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -83208,7 +83208,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -83216,7 +83216,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -83224,7 +83224,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -83232,7 +83232,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -83240,7 +83240,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -83248,7 +83248,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -83256,7 +83256,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -83264,7 +83264,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -83272,7 +83272,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -83280,7 +83280,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -83288,7 +83288,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -83296,7 +83296,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -83304,7 +83304,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -87098,7 +87098,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -87106,7 +87106,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -87114,7 +87114,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -87122,7 +87122,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -87130,7 +87130,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -87138,7 +87138,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -87146,7 +87146,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -87154,7 +87154,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -87162,7 +87162,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -87170,7 +87170,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -87178,7 +87178,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -87186,7 +87186,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -87194,7 +87194,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -87202,7 +87202,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -87210,7 +87210,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -91004,7 +91004,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -91012,7 +91012,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -91020,7 +91020,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -91028,7 +91028,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -91036,7 +91036,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -91044,7 +91044,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -91052,7 +91052,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -91060,7 +91060,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -91068,7 +91068,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -91076,7 +91076,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -91084,7 +91084,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -91092,7 +91092,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -91100,7 +91100,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -91108,7 +91108,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -91116,7 +91116,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "not_for_sale,experimental_base,axe,one_hand_weapon,onehand,weapon,default",
@@ -94910,7 +94910,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -94918,7 +94918,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -94926,7 +94926,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -94934,7 +94934,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -94942,7 +94942,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -94950,7 +94950,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -94958,7 +94958,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -94966,7 +94966,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -94974,7 +94974,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -94982,7 +94982,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -94990,7 +94990,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -94998,7 +94998,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -95006,7 +95006,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -95014,7 +95014,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -95022,7 +95022,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -98816,7 +98816,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -98824,7 +98824,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -98832,7 +98832,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -98840,7 +98840,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -98848,7 +98848,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -98856,7 +98856,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -98864,7 +98864,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -98872,7 +98872,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -98880,7 +98880,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -98888,7 +98888,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -98896,7 +98896,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -98904,7 +98904,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -98912,7 +98912,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -98920,7 +98920,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -98928,7 +98928,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -102722,7 +102722,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -102730,7 +102730,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -102738,7 +102738,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -102746,7 +102746,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -102754,7 +102754,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -102762,7 +102762,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -102770,7 +102770,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -102778,7 +102778,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -102786,7 +102786,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -102794,7 +102794,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -102802,7 +102802,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -102810,7 +102810,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -102818,7 +102818,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -102826,7 +102826,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -102834,7 +102834,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "not_for_sale,maraketh,axe,one_hand_weapon,onehand,weapon,default",
@@ -106628,7 +106628,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -106636,7 +106636,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -106644,7 +106644,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -106652,7 +106652,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -106660,7 +106660,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -106668,7 +106668,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -106676,7 +106676,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -106684,7 +106684,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -106692,7 +106692,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -106700,7 +106700,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -106708,7 +106708,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -106716,7 +106716,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -106724,7 +106724,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -106732,7 +106732,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -106740,7 +106740,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -110534,7 +110534,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -110542,7 +110542,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -110550,7 +110550,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -110558,7 +110558,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -110566,7 +110566,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -110574,7 +110574,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -110582,7 +110582,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -110590,7 +110590,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -110598,7 +110598,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -110606,7 +110606,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -110614,7 +110614,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -110622,7 +110622,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -110630,7 +110630,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -110638,7 +110638,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -110646,7 +110646,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -114440,7 +114440,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -114448,7 +114448,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -114456,7 +114456,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -114464,7 +114464,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -114472,7 +114472,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -114480,7 +114480,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -114488,7 +114488,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -114496,7 +114496,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -114504,7 +114504,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -114512,7 +114512,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -114520,7 +114520,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -114528,7 +114528,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -114536,7 +114536,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -114544,7 +114544,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -114552,7 +114552,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -118346,7 +118346,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -118354,7 +118354,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -118362,7 +118362,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -118370,7 +118370,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -118378,7 +118378,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -118386,7 +118386,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -118394,7 +118394,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -118402,7 +118402,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -118410,7 +118410,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -118418,7 +118418,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -118426,7 +118426,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -118434,7 +118434,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -118442,7 +118442,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -118450,7 +118450,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -118458,7 +118458,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -122252,7 +122252,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -122260,7 +122260,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -122268,7 +122268,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -122276,7 +122276,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -122284,7 +122284,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -122292,7 +122292,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -122300,7 +122300,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -122308,7 +122308,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -122316,7 +122316,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -122324,7 +122324,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -122332,7 +122332,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -122340,7 +122340,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -122348,7 +122348,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -122356,7 +122356,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -122364,7 +122364,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "top_tier_base_item_type,axe,one_hand_weapon,onehand,weapon,default",
@@ -126158,7 +126158,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -126166,7 +126166,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -126174,7 +126174,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -126182,7 +126182,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -126190,7 +126190,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -126198,7 +126198,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -126206,7 +126206,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -126214,7 +126214,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -126222,7 +126222,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -126230,7 +126230,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -126238,7 +126238,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -126246,7 +126246,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -126254,7 +126254,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -126262,7 +126262,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -126270,7 +126270,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -130064,7 +130064,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -130072,7 +130072,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -130080,7 +130080,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -130088,7 +130088,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -130096,7 +130096,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -130104,7 +130104,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -130112,7 +130112,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -130120,7 +130120,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -130128,7 +130128,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -130136,7 +130136,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -130144,7 +130144,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -130152,7 +130152,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -130160,7 +130160,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -130168,7 +130168,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -130176,7 +130176,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -133970,7 +133970,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedChaosPerLowestAttribute",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeLocalAddedChaosDamagePerLowestAttribute",
       "weight": 250,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -133978,7 +133978,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedColdPerDex",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedColdDamagePerDexterity",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -133986,7 +133986,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeAddedFirePerStr",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAddedFireDamagePerStrength",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -133994,7 +133994,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedAttackSpeed",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalAttackSpeed",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -134002,7 +134002,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeLocalAlwaysHitReducedCriticalStrikeChance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeAlwaysHitsAndLocalCriticalStrikeChance",
       "weight": 625,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -134010,7 +134010,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -134018,7 +134018,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -134026,7 +134026,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -134034,7 +134034,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeRampage1",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSimulatedRampage",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -134042,7 +134042,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -134050,7 +134050,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -134058,7 +134058,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -134066,7 +134066,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -134074,7 +134074,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "axe,one_hand_weapon,onehand,weapon,default",
@@ -134082,7 +134082,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "axe,one_hand_weapon,onehand,weapon,default",

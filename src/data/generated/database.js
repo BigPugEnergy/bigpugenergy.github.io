@@ -5,7 +5,7 @@ export const DATABASE = {
   "source": {
     "name": "RePoE",
     "url": "https://repoe-fork.github.io/",
-    "generatedAt": "2026-11-16T14:42:59.747Z"
+    "generatedAt": "2026-11-23T17:18:58.607Z"
   },
   "baseTypes": [
     {

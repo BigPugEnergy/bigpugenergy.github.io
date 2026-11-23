@@ -21843,7 +21843,7 @@ export const MODS = {
   "WeaponTreeMaximumEnduranceCharges": {
     "id": "WeaponTreeMaximumEnduranceCharges",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeMaximumCharges",
     "type": "WeaponTreeMaximumCharges",
@@ -21886,7 +21886,7 @@ export const MODS = {
   "WeaponTreeMaximumFrenzyCharges": {
     "id": "WeaponTreeMaximumFrenzyCharges",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeMaximumCharges",
     "type": "WeaponTreeMaximumCharges",
@@ -21929,7 +21929,7 @@ export const MODS = {
   "WeaponTreeMaximumPowerCharges": {
     "id": "WeaponTreeMaximumPowerCharges",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeMaximumCharges",
     "type": "WeaponTreeMaximumCharges",
@@ -21972,7 +21972,7 @@ export const MODS = {
   "WeaponTreeSupportEmpower": {
     "id": "WeaponTreeSupportEmpower",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeSupportEmpower",
     "type": "WeaponTreeSupportEmpower",
@@ -22005,7 +22005,7 @@ export const MODS = {
   "WeaponTreeSupportEmpowerHardMode": {
     "id": "WeaponTreeSupportEmpowerHardMode",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeSupportEmpower",
     "type": "WeaponTreeSupportEmpower",
@@ -22038,7 +22038,7 @@ export const MODS = {
   "WeaponTreeSupportEnhance": {
     "id": "WeaponTreeSupportEnhance",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeSupportEnhance",
     "type": "WeaponTreeSupportEnhance",
@@ -22071,7 +22071,7 @@ export const MODS = {
   "WeaponTreeSupportEnhanceHardMode": {
     "id": "WeaponTreeSupportEnhanceHardMode",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeSupportEnhance",
     "type": "WeaponTreeSupportEnhance",
@@ -22104,7 +22104,7 @@ export const MODS = {
   "WeaponTreeSupportEnlighten": {
     "id": "WeaponTreeSupportEnlighten",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeSupportEnlighten",
     "type": "WeaponTreeSupportEnlighten",
@@ -22137,7 +22137,7 @@ export const MODS = {
   "WeaponTreeSupportEnlightenHardMode": {
     "id": "WeaponTreeSupportEnlightenHardMode",
     "name": "",
-    "generationType": "crucible_unique_tree",
+    "generationType": "crucible_tree_mutation",
     "domain": "item",
     "group": "WeaponTreeSupportEnlighten",
     "type": "WeaponTreeSupportEnlighten",
@@ -35340,7 +35340,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -35348,7 +35348,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -35356,7 +35356,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -35364,7 +35364,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -35372,7 +35372,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -35380,7 +35380,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -35388,7 +35388,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -35396,7 +35396,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -35404,7 +35404,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -39494,7 +39494,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -39502,7 +39502,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -39510,7 +39510,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -39518,7 +39518,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -39526,7 +39526,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -39534,7 +39534,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -39542,7 +39542,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -39550,7 +39550,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -39558,7 +39558,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -43544,7 +43544,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -43552,7 +43552,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -43560,7 +43560,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -43568,7 +43568,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -43576,7 +43576,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -43584,7 +43584,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -43592,7 +43592,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -43600,7 +43600,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -43608,7 +43608,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -47626,7 +47626,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -47634,7 +47634,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -47642,7 +47642,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -47650,7 +47650,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -47658,7 +47658,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -47666,7 +47666,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -47674,7 +47674,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -47682,7 +47682,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -47690,7 +47690,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -51708,7 +51708,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -51716,7 +51716,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -51724,7 +51724,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -51732,7 +51732,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -51740,7 +51740,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -51748,7 +51748,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -51756,7 +51756,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -51764,7 +51764,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -51772,7 +51772,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -55622,7 +55622,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -55630,7 +55630,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -55638,7 +55638,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -55646,7 +55646,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -55654,7 +55654,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -55662,7 +55662,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -55670,7 +55670,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -55678,7 +55678,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -55686,7 +55686,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -59216,7 +59216,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -59224,7 +59224,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -59232,7 +59232,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -59240,7 +59240,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -59248,7 +59248,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -59256,7 +59256,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -59264,7 +59264,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -59272,7 +59272,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -59280,7 +59280,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -63530,7 +63530,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,shield,armour,default",
@@ -63538,7 +63538,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,shield,armour,default",
@@ -63546,7 +63546,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,shield,armour,default",
@@ -63554,7 +63554,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,shield,armour,default",
@@ -63562,7 +63562,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,shield,armour,default",
@@ -63570,7 +63570,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,shield,armour,default",
@@ -63578,7 +63578,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,shield,armour,default",
@@ -63586,7 +63586,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,shield,armour,default",
@@ -63594,7 +63594,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,shield,armour,default",
@@ -67612,7 +67612,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -67620,7 +67620,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -67628,7 +67628,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -67636,7 +67636,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -67644,7 +67644,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -67652,7 +67652,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -67660,7 +67660,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -67668,7 +67668,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -67676,7 +67676,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -71662,7 +71662,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -71670,7 +71670,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -71678,7 +71678,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -71686,7 +71686,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -71694,7 +71694,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -71702,7 +71702,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -71710,7 +71710,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -71718,7 +71718,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -71726,7 +71726,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -75184,7 +75184,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -75192,7 +75192,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -75200,7 +75200,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -75208,7 +75208,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -75216,7 +75216,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -75224,7 +75224,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -75232,7 +75232,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -75240,7 +75240,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -75248,7 +75248,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -78706,7 +78706,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -78714,7 +78714,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -78722,7 +78722,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -78730,7 +78730,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -78738,7 +78738,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -78746,7 +78746,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -78754,7 +78754,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -78762,7 +78762,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -78770,7 +78770,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -82860,7 +82860,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -82868,7 +82868,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -82876,7 +82876,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -82884,7 +82884,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -82892,7 +82892,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -82900,7 +82900,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -82908,7 +82908,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -82916,7 +82916,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -82924,7 +82924,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -86774,7 +86774,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -86782,7 +86782,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -86790,7 +86790,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -86798,7 +86798,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -86806,7 +86806,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -86814,7 +86814,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -86822,7 +86822,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -86830,7 +86830,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -86838,7 +86838,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -90296,7 +90296,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -90304,7 +90304,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -90312,7 +90312,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -90320,7 +90320,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -90328,7 +90328,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -90336,7 +90336,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -90344,7 +90344,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -90352,7 +90352,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -90360,7 +90360,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -94378,7 +94378,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -94386,7 +94386,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -94394,7 +94394,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -94402,7 +94402,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -94410,7 +94410,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -94418,7 +94418,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -94426,7 +94426,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -94434,7 +94434,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -94442,7 +94442,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -98460,7 +98460,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -98468,7 +98468,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -98476,7 +98476,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -98484,7 +98484,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -98492,7 +98492,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -98500,7 +98500,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -98508,7 +98508,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -98516,7 +98516,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -98524,7 +98524,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -102510,7 +102510,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -102518,7 +102518,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -102526,7 +102526,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -102534,7 +102534,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -102542,7 +102542,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -102550,7 +102550,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -102558,7 +102558,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -102566,7 +102566,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -102574,7 +102574,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -106104,7 +106104,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -106112,7 +106112,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -106120,7 +106120,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -106128,7 +106128,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -106136,7 +106136,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -106144,7 +106144,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -106152,7 +106152,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -106160,7 +106160,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -106168,7 +106168,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -109626,7 +109626,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -109634,7 +109634,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -109642,7 +109642,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -109650,7 +109650,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -109658,7 +109658,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -109666,7 +109666,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -109674,7 +109674,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -109682,7 +109682,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -109690,7 +109690,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -113780,7 +113780,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -113788,7 +113788,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -113796,7 +113796,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -113804,7 +113804,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -113812,7 +113812,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -113820,7 +113820,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -113828,7 +113828,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -113836,7 +113836,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -113844,7 +113844,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -117302,7 +117302,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -117310,7 +117310,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -117318,7 +117318,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -117326,7 +117326,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -117334,7 +117334,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -117342,7 +117342,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -117350,7 +117350,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -117358,7 +117358,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -117366,7 +117366,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -120824,7 +120824,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -120832,7 +120832,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -120840,7 +120840,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -120848,7 +120848,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -120856,7 +120856,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -120864,7 +120864,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -120872,7 +120872,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -120880,7 +120880,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -120888,7 +120888,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -124418,7 +124418,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -124426,7 +124426,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -124434,7 +124434,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -124442,7 +124442,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -124450,7 +124450,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -124458,7 +124458,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -124466,7 +124466,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -124474,7 +124474,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -124482,7 +124482,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -127940,7 +127940,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -127948,7 +127948,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -127956,7 +127956,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -127964,7 +127964,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -127972,7 +127972,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -127980,7 +127980,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -127988,7 +127988,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -127996,7 +127996,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -128004,7 +128004,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -131854,7 +131854,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -131862,7 +131862,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -131870,7 +131870,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -131878,7 +131878,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -131886,7 +131886,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -131894,7 +131894,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -131902,7 +131902,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -131910,7 +131910,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -131918,7 +131918,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -135448,7 +135448,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -135456,7 +135456,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -135464,7 +135464,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -135472,7 +135472,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -135480,7 +135480,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -135488,7 +135488,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -135496,7 +135496,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -135504,7 +135504,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -135512,7 +135512,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -139602,7 +139602,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -139610,7 +139610,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -139618,7 +139618,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -139626,7 +139626,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -139634,7 +139634,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -139642,7 +139642,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -139650,7 +139650,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -139658,7 +139658,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -139666,7 +139666,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -143124,7 +143124,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -143132,7 +143132,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -143140,7 +143140,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -143148,7 +143148,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -143156,7 +143156,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -143164,7 +143164,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -143172,7 +143172,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -143180,7 +143180,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -143188,7 +143188,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -147038,7 +147038,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -147046,7 +147046,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -147054,7 +147054,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -147062,7 +147062,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -147070,7 +147070,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -147078,7 +147078,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -147086,7 +147086,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -147094,7 +147094,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -147102,7 +147102,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -150632,7 +150632,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -150640,7 +150640,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -150648,7 +150648,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -150656,7 +150656,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -150664,7 +150664,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -150672,7 +150672,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -150680,7 +150680,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -150688,7 +150688,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -150696,7 +150696,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -154226,7 +154226,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -154234,7 +154234,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -154242,7 +154242,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -154250,7 +154250,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -154258,7 +154258,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -154266,7 +154266,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -154274,7 +154274,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -154282,7 +154282,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -154290,7 +154290,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -158308,7 +158308,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -158316,7 +158316,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -158324,7 +158324,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -158332,7 +158332,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -158340,7 +158340,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -158348,7 +158348,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -158356,7 +158356,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -158364,7 +158364,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -158372,7 +158372,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -162358,7 +162358,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -162366,7 +162366,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -162374,7 +162374,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -162382,7 +162382,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -162390,7 +162390,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -162398,7 +162398,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -162406,7 +162406,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -162414,7 +162414,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -162422,7 +162422,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -165880,7 +165880,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -165888,7 +165888,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -165896,7 +165896,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -165904,7 +165904,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -165912,7 +165912,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -165920,7 +165920,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -165928,7 +165928,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -165936,7 +165936,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -165944,7 +165944,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -170034,7 +170034,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -170042,7 +170042,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -170050,7 +170050,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -170058,7 +170058,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -170066,7 +170066,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -170074,7 +170074,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -170082,7 +170082,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -170090,7 +170090,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -170098,7 +170098,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -173556,7 +173556,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -173564,7 +173564,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -173572,7 +173572,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -173580,7 +173580,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -173588,7 +173588,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -173596,7 +173596,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -173604,7 +173604,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -173612,7 +173612,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -173620,7 +173620,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -177470,7 +177470,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -177478,7 +177478,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -177486,7 +177486,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -177494,7 +177494,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -177502,7 +177502,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -177510,7 +177510,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -177518,7 +177518,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -177526,7 +177526,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -177534,7 +177534,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -181784,7 +181784,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,top_tier_base_item_type,shield,armour,default",
@@ -181792,7 +181792,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,top_tier_base_item_type,shield,armour,default",
@@ -181800,7 +181800,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,top_tier_base_item_type,shield,armour,default",
@@ -181808,7 +181808,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,top_tier_base_item_type,shield,armour,default",
@@ -181816,7 +181816,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,top_tier_base_item_type,shield,armour,default",
@@ -181824,7 +181824,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,top_tier_base_item_type,shield,armour,default",
@@ -181832,7 +181832,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,top_tier_base_item_type,shield,armour,default",
@@ -181840,7 +181840,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,top_tier_base_item_type,shield,armour,default",
@@ -181848,7 +181848,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,top_tier_base_item_type,shield,armour,default",
@@ -185378,7 +185378,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -185386,7 +185386,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -185394,7 +185394,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -185402,7 +185402,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -185410,7 +185410,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -185418,7 +185418,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -185426,7 +185426,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -185434,7 +185434,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -185442,7 +185442,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -188900,7 +188900,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -188908,7 +188908,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -188916,7 +188916,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -188924,7 +188924,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -188932,7 +188932,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -188940,7 +188940,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -188948,7 +188948,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -188956,7 +188956,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -188964,7 +188964,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -192494,7 +192494,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -192502,7 +192502,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -192510,7 +192510,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -192518,7 +192518,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -192526,7 +192526,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -192534,7 +192534,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -192542,7 +192542,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -192550,7 +192550,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -192558,7 +192558,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -196088,7 +196088,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -196096,7 +196096,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -196104,7 +196104,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -196112,7 +196112,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -196120,7 +196120,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -196128,7 +196128,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -196136,7 +196136,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -196144,7 +196144,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -196152,7 +196152,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -198994,7 +198994,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,demigods,shield,armour,default",
@@ -199002,7 +199002,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,demigods,shield,armour,default",
@@ -199010,7 +199010,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "not_for_sale,demigods,shield,armour,default",
@@ -199018,7 +199018,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "not_for_sale,demigods,shield,armour,default",
@@ -199026,7 +199026,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "not_for_sale,demigods,shield,armour,default",
@@ -199034,7 +199034,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "not_for_sale,demigods,shield,armour,default",
@@ -199042,7 +199042,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "not_for_sale,demigods,shield,armour,default",
@@ -199050,7 +199050,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "not_for_sale,demigods,shield,armour,default",
@@ -199058,7 +199058,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "not_for_sale,demigods,shield,armour,default",
@@ -202588,7 +202588,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -202596,7 +202596,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -202604,7 +202604,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -202612,7 +202612,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -202620,7 +202620,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -202628,7 +202628,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -202636,7 +202636,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -202644,7 +202644,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -202652,7 +202652,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -206638,7 +206638,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -206646,7 +206646,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -206654,7 +206654,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -206662,7 +206662,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -206670,7 +206670,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -206678,7 +206678,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -206686,7 +206686,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -206694,7 +206694,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -206702,7 +206702,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -210160,7 +210160,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -210168,7 +210168,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -210176,7 +210176,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -210184,7 +210184,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -210192,7 +210192,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -210200,7 +210200,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -210208,7 +210208,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -210216,7 +210216,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -210224,7 +210224,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -213754,7 +213754,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -213762,7 +213762,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -213770,7 +213770,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -213778,7 +213778,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -213786,7 +213786,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -213794,7 +213794,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -213802,7 +213802,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -213810,7 +213810,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -213818,7 +213818,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -217348,7 +217348,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -217356,7 +217356,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -217364,7 +217364,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -217372,7 +217372,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -217380,7 +217380,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -217388,7 +217388,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -217396,7 +217396,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -217404,7 +217404,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -217412,7 +217412,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -221662,7 +221662,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,shield,armour,default",
@@ -221670,7 +221670,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,shield,armour,default",
@@ -221678,7 +221678,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,shield,armour,default",
@@ -221686,7 +221686,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,shield,armour,default",
@@ -221694,7 +221694,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,shield,armour,default",
@@ -221702,7 +221702,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,shield,armour,default",
@@ -221710,7 +221710,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,shield,armour,default",
@@ -221718,7 +221718,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,shield,armour,default",
@@ -221726,7 +221726,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "int_armour,focus,focus_can_roll_minion_modifiers,shield,armour,default",
@@ -225712,7 +225712,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -225720,7 +225720,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -225728,7 +225728,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -225736,7 +225736,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -225744,7 +225744,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -225752,7 +225752,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -225760,7 +225760,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -225768,7 +225768,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -225776,7 +225776,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -229762,7 +229762,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -229770,7 +229770,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -229778,7 +229778,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -229786,7 +229786,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -229794,7 +229794,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -229802,7 +229802,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -229810,7 +229810,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -229818,7 +229818,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -229826,7 +229826,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -233356,7 +233356,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -233364,7 +233364,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -233372,7 +233372,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -233380,7 +233380,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -233388,7 +233388,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -233396,7 +233396,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -233404,7 +233404,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -233412,7 +233412,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -233420,7 +233420,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -237438,7 +237438,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -237446,7 +237446,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -237454,7 +237454,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -237462,7 +237462,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -237470,7 +237470,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -237478,7 +237478,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -237486,7 +237486,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -237494,7 +237494,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -237502,7 +237502,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -241520,7 +241520,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -241528,7 +241528,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -241536,7 +241536,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -241544,7 +241544,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -241552,7 +241552,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -241560,7 +241560,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -241568,7 +241568,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -241576,7 +241576,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -241584,7 +241584,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -245602,7 +245602,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -245610,7 +245610,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -245618,7 +245618,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -245626,7 +245626,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -245634,7 +245634,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -245642,7 +245642,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -245650,7 +245650,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -245658,7 +245658,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -245666,7 +245666,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -249124,7 +249124,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -249132,7 +249132,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -249140,7 +249140,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -249148,7 +249148,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -249156,7 +249156,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -249164,7 +249164,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -249172,7 +249172,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -249180,7 +249180,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -249188,7 +249188,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -252646,7 +252646,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -252654,7 +252654,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -252662,7 +252662,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -252670,7 +252670,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -252678,7 +252678,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -252686,7 +252686,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -252694,7 +252694,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -252702,7 +252702,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -252710,7 +252710,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -256560,7 +256560,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -256568,7 +256568,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -256576,7 +256576,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -256584,7 +256584,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -256592,7 +256592,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -256600,7 +256600,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -256608,7 +256608,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -256616,7 +256616,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -256624,7 +256624,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -260714,7 +260714,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -260722,7 +260722,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -260730,7 +260730,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -260738,7 +260738,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -260746,7 +260746,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -260754,7 +260754,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -260762,7 +260762,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -260770,7 +260770,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -260778,7 +260778,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -264796,7 +264796,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -264804,7 +264804,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -264812,7 +264812,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -264820,7 +264820,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -264828,7 +264828,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -264836,7 +264836,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -264844,7 +264844,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -264852,7 +264852,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -264860,7 +264860,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -268390,7 +268390,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -268398,7 +268398,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -268406,7 +268406,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -268414,7 +268414,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -268422,7 +268422,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -268430,7 +268430,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -268438,7 +268438,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -268446,7 +268446,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -268454,7 +268454,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -272544,7 +272544,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -272552,7 +272552,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -272560,7 +272560,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -272568,7 +272568,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -272576,7 +272576,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -272584,7 +272584,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -272592,7 +272592,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -272600,7 +272600,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -272608,7 +272608,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -276138,7 +276138,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -276146,7 +276146,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -276154,7 +276154,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -276162,7 +276162,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -276170,7 +276170,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -276178,7 +276178,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -276186,7 +276186,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -276194,7 +276194,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -276202,7 +276202,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -279660,7 +279660,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -279668,7 +279668,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -279676,7 +279676,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -279684,7 +279684,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -279692,7 +279692,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -279700,7 +279700,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -279708,7 +279708,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -279716,7 +279716,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -279724,7 +279724,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -283254,7 +283254,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -283262,7 +283262,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -283270,7 +283270,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -283278,7 +283278,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -283286,7 +283286,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -283294,7 +283294,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -283302,7 +283302,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -283310,7 +283310,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -283318,7 +283318,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -286776,7 +286776,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -286784,7 +286784,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -286792,7 +286792,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -286800,7 +286800,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -286808,7 +286808,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -286816,7 +286816,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -286824,7 +286824,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -286832,7 +286832,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -286840,7 +286840,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,top_tier_base_item_type,shield,armour,default",
@@ -290858,7 +290858,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -290866,7 +290866,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -290874,7 +290874,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -290882,7 +290882,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -290890,7 +290890,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -290898,7 +290898,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -290906,7 +290906,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -290914,7 +290914,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -290922,7 +290922,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -294452,7 +294452,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -294460,7 +294460,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -294468,7 +294468,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -294476,7 +294476,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -294484,7 +294484,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -294492,7 +294492,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -294500,7 +294500,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -294508,7 +294508,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -294516,7 +294516,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_armour,dex_shield,not_for_sale,experimental_base,shield,armour,default",
@@ -298606,7 +298606,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -298614,7 +298614,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -298622,7 +298622,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -298630,7 +298630,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -298638,7 +298638,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -298646,7 +298646,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -298654,7 +298654,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -298662,7 +298662,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -298670,7 +298670,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -302128,7 +302128,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -302136,7 +302136,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -302144,7 +302144,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -302152,7 +302152,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -302160,7 +302160,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -302168,7 +302168,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -302176,7 +302176,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -302184,7 +302184,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -302192,7 +302192,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -306282,7 +306282,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -306290,7 +306290,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -306298,7 +306298,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -306306,7 +306306,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -306314,7 +306314,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -306322,7 +306322,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -306330,7 +306330,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -306338,7 +306338,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -306346,7 +306346,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -310364,7 +310364,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -310372,7 +310372,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -310380,7 +310380,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -310388,7 +310388,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -310396,7 +310396,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -310404,7 +310404,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -310412,7 +310412,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -310420,7 +310420,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -310428,7 +310428,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -313886,7 +313886,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -313894,7 +313894,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -313902,7 +313902,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -313910,7 +313910,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -313918,7 +313918,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -313926,7 +313926,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -313934,7 +313934,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -313942,7 +313942,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -313950,7 +313950,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -317800,7 +317800,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -317808,7 +317808,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -317816,7 +317816,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -317824,7 +317824,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -317832,7 +317832,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -317840,7 +317840,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -317848,7 +317848,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -317856,7 +317856,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -317864,7 +317864,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -321714,7 +321714,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -321722,7 +321722,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -321730,7 +321730,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -321738,7 +321738,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -321746,7 +321746,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -321754,7 +321754,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -321762,7 +321762,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -321770,7 +321770,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -321778,7 +321778,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -325236,7 +325236,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -325244,7 +325244,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -325252,7 +325252,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -325260,7 +325260,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -325268,7 +325268,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -325276,7 +325276,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -325284,7 +325284,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -325292,7 +325292,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -325300,7 +325300,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -329390,7 +329390,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -329398,7 +329398,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -329406,7 +329406,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -329414,7 +329414,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -329422,7 +329422,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -329430,7 +329430,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -329438,7 +329438,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -329446,7 +329446,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -329454,7 +329454,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -333544,7 +333544,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -333552,7 +333552,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -333560,7 +333560,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -333568,7 +333568,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -333576,7 +333576,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -333584,7 +333584,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -333592,7 +333592,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -333600,7 +333600,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -333608,7 +333608,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,shield,armour,default",
@@ -337458,7 +337458,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -337466,7 +337466,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -337474,7 +337474,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -337482,7 +337482,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -337490,7 +337490,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -337498,7 +337498,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -337506,7 +337506,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -337514,7 +337514,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -337522,7 +337522,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -341372,7 +341372,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -341380,7 +341380,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -341388,7 +341388,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -341396,7 +341396,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -341404,7 +341404,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -341412,7 +341412,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -341420,7 +341420,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -341428,7 +341428,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -341436,7 +341436,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -345286,7 +345286,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -345294,7 +345294,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -345302,7 +345302,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -345310,7 +345310,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -345318,7 +345318,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -345326,7 +345326,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -345334,7 +345334,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -345342,7 +345342,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -345350,7 +345350,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -348808,7 +348808,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -348816,7 +348816,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -348824,7 +348824,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -348832,7 +348832,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -348840,7 +348840,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -348848,7 +348848,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -348856,7 +348856,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -348864,7 +348864,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -348872,7 +348872,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_armour,str_shield,shield,armour,default",
@@ -352890,7 +352890,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -352898,7 +352898,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -352906,7 +352906,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -352914,7 +352914,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -352922,7 +352922,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -352930,7 +352930,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -352938,7 +352938,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -352946,7 +352946,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -352954,7 +352954,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_int_armour,str_int_shield,shield,armour,default",
@@ -356804,7 +356804,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -356812,7 +356812,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -356820,7 +356820,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -356828,7 +356828,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -356836,7 +356836,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -356844,7 +356844,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -356852,7 +356852,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -356860,7 +356860,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -356868,7 +356868,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -360854,7 +360854,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -360862,7 +360862,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -360870,7 +360870,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -360878,7 +360878,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -360886,7 +360886,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -360894,7 +360894,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -360902,7 +360902,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -360910,7 +360910,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -360918,7 +360918,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -365008,7 +365008,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -365016,7 +365016,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -365024,7 +365024,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -365032,7 +365032,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -365040,7 +365040,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -365048,7 +365048,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -365056,7 +365056,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -365064,7 +365064,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -365072,7 +365072,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_int_armour,dex_int_shield,top_tier_base_item_type,shield,armour,default",
@@ -369058,7 +369058,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -369066,7 +369066,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -369074,7 +369074,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -369082,7 +369082,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -369090,7 +369090,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -369098,7 +369098,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -369106,7 +369106,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -369114,7 +369114,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -369122,7 +369122,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -372972,7 +372972,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -372980,7 +372980,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -372988,7 +372988,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -372996,7 +372996,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -373004,7 +373004,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -373012,7 +373012,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -373020,7 +373020,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -373028,7 +373028,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -373036,7 +373036,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "str_dex_armour,str_dex_shield,shield,armour,default",
@@ -377022,7 +377022,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -377030,7 +377030,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -377038,7 +377038,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -377046,7 +377046,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -377054,7 +377054,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -377062,7 +377062,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -377070,7 +377070,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -377078,7 +377078,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -377086,7 +377086,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -381072,7 +381072,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -381080,7 +381080,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -381088,7 +381088,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -381096,7 +381096,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -381104,7 +381104,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -381112,7 +381112,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -381120,7 +381120,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -381128,7 +381128,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -381136,7 +381136,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -385122,7 +385122,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -385130,7 +385130,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -385138,7 +385138,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -385146,7 +385146,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -385154,7 +385154,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -385162,7 +385162,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -385170,7 +385170,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -385178,7 +385178,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -385186,7 +385186,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "int_armour,focus,not_for_sale,experimental_base,shield,armour,default",
@@ -389172,7 +389172,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -389180,7 +389180,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -389188,7 +389188,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -389196,7 +389196,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -389204,7 +389204,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -389212,7 +389212,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -389220,7 +389220,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -389228,7 +389228,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -389236,7 +389236,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -392766,7 +392766,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -392774,7 +392774,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -392782,7 +392782,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -392790,7 +392790,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -392798,7 +392798,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -392806,7 +392806,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -392814,7 +392814,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -392822,7 +392822,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -392830,7 +392830,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_armour,dex_shield,top_tier_base_item_type,shield,armour,default",
@@ -396816,7 +396816,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -396824,7 +396824,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -396832,7 +396832,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -396840,7 +396840,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -396848,7 +396848,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -396856,7 +396856,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -396864,7 +396864,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -396872,7 +396872,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -396880,7 +396880,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "int_armour,focus,top_tier_base_item_type,shield,armour,default",
@@ -400866,7 +400866,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -400874,7 +400874,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -400882,7 +400882,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -400890,7 +400890,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -400898,7 +400898,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -400906,7 +400906,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -400914,7 +400914,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -400922,7 +400922,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -400930,7 +400930,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -404460,7 +404460,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -404468,7 +404468,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -404476,7 +404476,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -404484,7 +404484,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -404492,7 +404492,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -404500,7 +404500,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -404508,7 +404508,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -404516,7 +404516,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -404524,7 +404524,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "dex_armour,dex_shield,shield,armour,default",
@@ -408510,7 +408510,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumEnduranceCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -408518,7 +408518,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumFrenzyCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -408526,7 +408526,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeMaximumPowerCharges",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeMaximumCharges",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -408534,7 +408534,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpower",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -408542,7 +408542,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEmpowerHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEmpower",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -408550,7 +408550,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhance",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -408558,7 +408558,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnhanceHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnhance",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
@@ -408566,7 +408566,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlighten",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 500,
       "source": "int_armour,focus,shield,armour,default",
@@ -408574,7 +408574,7 @@ export const MODS_BY_BASE = {
     },
     {
       "id": "WeaponTreeSupportEnlightenHardMode",
-      "generationType": "crucible_unique_tree",
+      "generationType": "crucible_tree_mutation",
       "group": "WeaponTreeSupportEnlighten",
       "weight": 125,
       "source": "int_armour,focus,shield,armour,default",
